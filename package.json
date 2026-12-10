@@ -1,0 +1,7 @@
+{
+  "name": "hark-bridge-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": { "hark-bridge-mcp": "index.mjs" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0", "zod": "^3.23.0" }
+}
